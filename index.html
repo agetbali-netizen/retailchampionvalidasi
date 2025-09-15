@@ -23,7 +23,6 @@
 </head>
 <body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen py-8">
     <div class="max-w-4xl mx-auto px-4">
-        <!-- Header -->
         <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
             <div class="text-center">
                 <h1 class="text-3xl font-bold text-gray-800 mb-2">Formulir Penilaian Asesor</h1>
@@ -31,9 +30,7 @@
             </div>
         </div>
 
-        <!-- Form -->
         <form id="assessmentForm" class="space-y-8">
-            <!-- Basic Info -->
             <div class="bg-white rounded-2xl shadow-xl p-8">
                 <h2 class="text-xl font-semibold text-gray-800 mb-6">Informasi Dasar</h2>
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -74,7 +71,6 @@
                 </div>
             </div>
 
-            <!-- Scoring Guide -->
             <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl shadow-xl p-8 text-white">
                 <h2 class="text-xl font-semibold mb-4">Petunjuk Penilaian</h2>
                 <p class="mb-4">Berikan skor untuk setiap kriteria menggunakan skala 1 hingga 5:</p>
@@ -102,9 +98,7 @@
                 </div>
             </div>
 
-            <!-- Assessment Criteria -->
             <div class="space-y-6">
-                <!-- Criteria 1 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">1. Pemahaman Periode Program</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta dapat menjelaskan dengan benar periode pelaksanaan kontes (Q3 & Q4 2025)?</p>
@@ -121,7 +115,6 @@
                     <input type="hidden" id="skor1" name="skor1">
                 </div>
 
-                <!-- Criteria 2 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">2. Kriteria Kualifikasi Peserta</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta dapat menjelaskan syarat minimum untuk menjadi peserta kontes, yaitu pencapaian minimal Total APE Retail sebesar Rp 120 juta?</p>
@@ -138,7 +131,6 @@
                     <input type="hidden" id="skor2" name="skor2">
                 </div>
 
-                <!-- Criteria 3 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">3. Struktur Hadiah (Reward)</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta mampu menjelaskan dengan benar struktur hadiah berdasarkan peringkat, termasuk jenis hadiah (sepeda motor, uang tunai) dan nominalnya untuk setiap kategori peringkat (Rank 1, 2-5, 6-10, dst.)?</p>
@@ -155,7 +147,6 @@
                     <input type="hidden" id="skor3" name="skor3">
                 </div>
 
-                <!-- Criteria 4 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">4. Penentuan Pemenang dengan Poin Sama</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta dapat menjelaskan proses penentuan pemenang jika ada beberapa peserta dengan pencapaian yang sama (berdasarkan Total APE Retail tertinggi dan diikuti oleh Jumlah Count Polis Retail tertinggi)?</p>
@@ -172,7 +163,6 @@
                     <input type="hidden" id="skor4" name="skor4">
                 </div>
 
-                <!-- Criteria 5 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">5. Aturan Khusus (Catatan)</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta mampu menjelaskan setidaknya dua dari poin catatan penting yang tertera pada poster, seperti: Perhitungan laps dan surrender, Ketidakberlakuan polis MIP, Aturan pembatalan produk program, Tanggung jawab pajak PPh 21.</p>
@@ -189,7 +179,6 @@
                     <input type="hidden" id="skor5" name="skor5">
                 </div>
 
-                <!-- Criteria 6 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">6. Kejelasan dan Struktur Penjelasan</h3>
                     <p class="text-gray-600 mb-4">Apakah penjelasan disampaikan dengan cara yang logis dan mudah diikuti? Apakah peserta menggunakan bahasa yang jelas tanpa ambigu?</p>
@@ -206,7 +195,6 @@
                     <input type="hidden" id="skor6" name="skor6">
                 </div>
 
-                <!-- Criteria 7 -->
                 <div class="bg-white rounded-2xl shadow-xl p-8">
                     <h3 class="text-lg font-semibold text-gray-800 mb-3">7. Kepercayaan Diri (Confidence)</h3>
                     <p class="text-gray-600 mb-4">Apakah peserta menunjukkan kepercayaan diri saat menjelaskan program? Apakah mereka menjawab pertanyaan tanpa ragu-ragu?</p>
@@ -224,7 +212,6 @@
                 </div>
             </div>
 
-            <!-- Summary -->
             <div class="bg-white rounded-2xl shadow-xl p-8">
                 <h2 class="text-xl font-semibold text-gray-800 mb-6">Ringkasan Penilaian dan Rekomendasi</h2>
                 <div class="mb-6">
@@ -242,7 +229,6 @@
                 </div>
             </div>
 
-            <!-- Submit Button -->
             <div class="text-center">
                 <button type="submit" class="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-semibold py-4 px-12 rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">
                     <span class="flex items-center gap-3">
@@ -258,6 +244,15 @@
 
     <script>
         let scores = {};
+        const criteriaDescriptions = {
+            1: "Pemahaman Periode Program",
+            2: "Kriteria Kualifikasi Peserta",
+            3: "Struktur Hadiah (Reward)",
+            4: "Penentuan Pemenang dengan Poin Sama",
+            5: "Aturan Khusus (Catatan)",
+            6: "Kejelasan dan Struktur Penjelasan",
+            7: "Kepercayaan Diri (Confidence)"
+        };
 
         function selectScore(criteria, score) {
             scores[criteria] = score;
@@ -286,10 +281,19 @@
         document.getElementById('assessmentForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
+            // Validate all required fields
+            const requiredFields = ['namaAsesor', 'namaPeserta', 'region', 'namaManager', 'tanggalPenilaian'];
+            for (const fieldId of requiredFields) {
+                if (!document.getElementById(fieldId).value) {
+                    alert('Mohon lengkapi semua informasi dasar.');
+                    return;
+                }
+            }
+
             // Validate all scores are selected
             for (let i = 1; i <= 7; i++) {
                 if (!scores[i]) {
-                    alert(`Mohon berikan skor untuk kriteria ${i}`);
+                    alert(`Mohon berikan skor untuk kriteria ${i}.`);
                     return;
                 }
             }
@@ -304,44 +308,42 @@
             const totalScore = Object.values(scores).reduce((sum, score) => sum + score, 0);
             
             // Build WhatsApp message
-            let message = `*FORMULIR PENILAIAN ASESOR*\n`;
-            message += `*Evaluasi Penjelasan Program Retail Champion*\n\n`;
-            message += `📋 *INFORMASI DASAR*\n`;
+            let message = `*📝 FORMULIR PENILAIAN ASESOR*\n\n`;
+            message += `*Program:* Retail Champion\n\n`;
+            message += `*==============================*\n`;
+            message += `*👤 INFORMASI DASAR*\n`;
+            message += `*==============================*\n`;
             message += `• Nama Asesor: ${namaAsesor}\n`;
             message += `• Nama Peserta: ${namaPeserta}\n`;
             message += `• Region: ${region}\n`;
             message += `• Nama Manager: ${namaManager}\n`;
             message += `• Tanggal Penilaian: ${tanggalPenilaian}\n\n`;
             
-            message += `📊 *HASIL PENILAIAN*\n`;
-            
-            const criteriaNames = [
-                'Pemahaman Periode Program',
-                'Kriteria Kualifikasi Peserta', 
-                'Struktur Hadiah (Reward)',
-                'Penentuan Pemenang dengan Poin Sama',
-                'Aturan Khusus (Catatan)',
-                'Kejelasan dan Struktur Penjelasan',
-                'Kepercayaan Diri (Confidence)'
-            ];
+            message += `*==============================*\n`;
+            message += `*📈 HASIL PENILAIAN*\n`;
+            message += `*==============================*\n\n`;
             
             for (let i = 1; i <= 7; i++) {
                 const catatan = document.getElementById(`catatan${i}`).value;
-                message += `\n${i}. *${criteriaNames[i-1]}*\n`;
+                message += `${i}. *${criteriaDescriptions[i]}*\n`;
                 message += `   Skor: ${scores[i]}/5\n`;
                 if (catatan) {
                     message += `   Catatan: ${catatan}\n`;
                 }
+                message += `\n`; // Add a new line for better spacing
             }
             
-            message += `\n📈 *RINGKASAN*\n`;
-            message += `• Skor Total: ${totalScore}/35 (${Math.round((totalScore/35)*100)}%)\n`;
+            message += `*==============================*\n`;
+            message += `*🌟 RINGKASAN & REKOMENDASI*\n`;
+            message += `*==============================*\n`;
+            message += `• *Skor Total:* ${totalScore}/35\n`;
             if (komentarUmum) {
-                message += `• Komentar Umum: ${komentarUmum}\n`;
+                message += `• *Komentar Umum:*\n${komentarUmum}\n`;
             }
-            
+            message += `\nTerima kasih atas penilaiannya! 🙏`;
+
             // Send to WhatsApp
-            const phoneNumber = '+62 857-3962-5400';
+            const phoneNumber = '+6285739625400';
             const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         });
@@ -349,6 +351,5 @@
         // Set today's date as default
         document.getElementById('tanggalPenilaian').value = new Date().toISOString().split('T')[0];
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97f615ad750e58c3',t:'MTc1NzkxNzkyMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'8a514d021f42a945',t:'MTcxOTk4NjgyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
-
